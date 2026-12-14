@@ -62,7 +62,17 @@
 
 ## 安装与使用
 
-将 `public/` 下任意 Skill 文件夹复制到你的全局 Agent Skills 目录（`~/.agents/skills/`）即可：
+### 一键使用（发给 AI Agent 自动安装）
+
+直接复制下面的提示词，发送给你的 AI Agent（Antigravity、Claude Code、Codex、Cursor 等）即可自动完成安装：
+
+```text
+请帮我从 https://github.com/ooooyasumi/SumiSkill 下载并安装 public/ 目录下的所有 Skill 到本机全局 Agent Skills 目录（~/.agents/skills/），安装完成后列出已安装的 Skill 清单。
+```
+
+### 手动安装
+
+也可以克隆仓库后，将 `public/` 下任意 Skill 文件夹复制到 `~/.agents/skills/`：
 
 ```bash
 git clone https://github.com/ooooyasumi/SumiSkill.git

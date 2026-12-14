@@ -62,7 +62,17 @@ Repository: <a href="https://github.com/ooooyasumi/SumiSkill">github.com/ooooyas
 
 ## Installation
 
-Copy any skill folder from `public/` into your global Agent Skills directory (`~/.agents/skills/`):
+### One-Click Install via AI Agent
+
+Copy the prompt below and send it directly to your AI Agent (Antigravity, Claude Code, Codex, Cursor, etc.):
+
+```text
+Please install the AI Agent Skills from https://github.com/ooooyasumi/SumiSkill (under the public/ directory) into my global Agent Skills directory (~/.agents/skills/), and list the installed skills once done.
+```
+
+### Manual Installation
+
+Alternatively, clone the repository and copy any skill folder from `public/` into `~/.agents/skills/`:
 
 ```bash
 git clone https://github.com/ooooyasumi/SumiSkill.git
