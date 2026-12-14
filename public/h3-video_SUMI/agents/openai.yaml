@@ -1,0 +1,3 @@
+interface:
+  display_name: "H3 Video Generation (SUMI)"
+  short_description: "Generate videos via MiniMax H3 with first/last frame, omni-reference, task polling, and download"

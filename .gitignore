@@ -1,0 +1,15 @@
+# Local secrets & credentials
+.api-key
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secret*.json
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+.venv/

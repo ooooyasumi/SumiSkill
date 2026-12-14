@@ -1,0 +1,3 @@
+interface:
+  display_name: "Doubao Voice (SUMI)"
+  short_description: "Cast voices and synthesize character dialogue with Doubao TTS 3.0, or generate BGM, SFX, ambience, and cinematic soundscapes with Seed Audio 1.0"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restrained UI (SUMI)"
+  short_description: "Eliminate redundant UI copy and craft Web, mobile, and desktop interfaces with natural interactions, clear hierarchy, and refined typography"
+  default_prompt: "Use $restrained-ui_SUMI to build or refine the current UI: strip redundant prompts and deliver clean typography with conventional interactions and clear visual hierarchy."
